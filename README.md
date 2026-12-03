@@ -1,8 +1,7 @@
-# Sistema de Agendamento de Barbearia
+Sistema de Agendamento de Barbearia
 
-Projeto de Engenharia de Software e Qualidade de Código desenvolvido para organizar agendamentos de barbearia, integrando especificação de requisitos, modelagem de dados (DFD) e suíte de testes unitários automatizados em C com **MinUnit**.
+Projeto de Engenharia de Software desenvolvido para organizar agendamentos de barbearia, integrando especificação de requisitos, modelagem de dados (DFD) e suíte de testes unitários automatizados em C com **MinUnit**.
 
-## Integrantes
 * **Davi Paraizo**
 * **Kerlon**
 
@@ -19,11 +18,4 @@ Projeto de Engenharia de Software e Qualidade de Código desenvolvido para organ
 ├── TesteProjetoBarbearia.c     # Suíte de testes unitários (MinUnit)
 ├── minunit.h                   # Biblioteca leve de asserções para testes em C
 └── .gitignore                  # Filtro para ignorar binários (.o, .exe) no Git
-```
-
-## Como Executar os Testes Unitários (C / MinUnit)
-No terminal (Git Bash ou PowerShell com GCC instalado):
-```bash
-gcc main.c TesteProjetoBarbearia.c -o TesteBarbearia
-./TesteBarbearia
 ```
