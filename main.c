@@ -1,11 +1,3 @@
-/**
- * @file main.c
- * @brief Implementacao das regras de negocio e validacoes do Sistema de Barbearia
- * @author Davi Paraizo
- * @author Kerlon
- * @date 2026
- */
-
 #include <string.h>
 
 int validar_horario(int hora) {
@@ -58,7 +50,7 @@ double calcular_total(const int codigos[], int quantidade) {
         if (codigos[i] == 2) tem_corte++;
     }
 
-    /* Desconto de combo: Sobrancelha (25) + Corte (35) = 60 -> 50 */
+    
     if (quantidade == 2 && tem_sobrancelha == 1 && tem_corte == 1) {
         total -= 10.0;
     }

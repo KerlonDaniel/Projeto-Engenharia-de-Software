@@ -1,4 +1,3 @@
-/* file: minunit.h */
 #ifndef MINUNIT_H
 #define MINUNIT_H
 
