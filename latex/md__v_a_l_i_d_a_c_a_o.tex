@@ -1,0 +1,19 @@
+\chapter{Matriz de Validação e Rastreabilidade -\/ Sistema de Agendamento de Barbearia }
+\hypertarget{md__v_a_l_i_d_a_c_a_o}{}\label{md__v_a_l_i_d_a_c_a_o}\index{Matriz de Validação e Rastreabilidade -\/ Sistema de Agendamento de Barbearia@{Matriz de Validação e Rastreabilidade -\/ Sistema de Agendamento de Barbearia}}
+\label{md__v_a_l_i_d_a_c_a_o_autotoc_md9}%
+\Hypertarget{md__v_a_l_i_d_a_c_a_o_autotoc_md9}%
+
+
+
+\begin{DoxyTable}{7}{}{}{1}
+\SetCell{bg=\tableheadbgcolor,font=\bfseries}ID  &\SetCell{bg=\tableheadbgcolor,font=\bfseries}Requisito  &\SetCell{bg=\tableheadbgcolor,font=\bfseries}Cenário de Teste  &\SetCell{bg=\tableheadbgcolor,font=\bfseries}Dados de Entrada  &\SetCell{bg=\tableheadbgcolor,font=\bfseries}Resultado Esperado  &\SetCell{bg=\tableheadbgcolor,font=\bfseries}Função Unitária ({\ttfamily \doxylink{_teste_projeto_barbearia_8c}{Teste\+Projeto\+Barbearia.\+c}})  &\SetCell{bg=\tableheadbgcolor,font=\bfseries}Status  \\
+{\bfseries{CT01}}  &RF01  &Cadastro válido de usuário  &CPF: {\ttfamily 12345678901}, Senha: {\ttfamily senha123}  &Usuário aceito ({\ttfamily 1})  &{\ttfamily teste\+\_\+validar\+\_\+usuario}  &Validado  \\
+{\bfseries{CT02}}  &RF01  &Cadastro inválido (CPF curto/\+senha curta)  &CPF: {\ttfamily 123}, Senha: {\ttfamily 1234}  &Cadastro bloqueado ({\ttfamily -\/1})  &{\ttfamily teste\+\_\+validar\+\_\+usuario}  &Validado  \\
+{\bfseries{CT03}}  &RF03  &Cadastro válido de serviço  &Duração: {\ttfamily 30}, Preço: {\ttfamily 25.\+0}, Ativo: {\ttfamily 1}  &Serviço aceito ({\ttfamily 1})  &{\ttfamily teste\+\_\+validar\+\_\+servico\+\_\+cadastro}  &Validado  \\
+{\bfseries{CT04}}  &RF03  &Cadastro inválido (preço/\+duração zero ou inativo)  &Duração: {\ttfamily 0}, Preço: {\ttfamily 0.\+0}, Ativo: {\ttfamily 0}  &Cadastro bloqueado ({\ttfamily -\/1})  &{\ttfamily teste\+\_\+validar\+\_\+servico\+\_\+cadastro}  &Validado  \\
+{\bfseries{CT05}}  &RF02  &Agendamento em horário livre  &Barbeiro {\ttfamily 1}, Dia {\ttfamily 15}, Hora {\ttfamily 15} (ocupado às {\ttfamily 14})  &Agendamento permitido ({\ttfamily 1})  &{\ttfamily teste\+\_\+verificar\+\_\+conflito\+\_\+agenda}  &Validado  \\
+{\bfseries{CT06}}  &RDD01  &Conflito de horário para o mesmo barbeiro  &Barbeiro {\ttfamily 1}, Dia {\ttfamily 15}, Hora {\ttfamily 14} (já ocupado)  &Conflito bloqueado ({\ttfamily -\/1})  &{\ttfamily teste\+\_\+verificar\+\_\+conflito\+\_\+agenda}  &Validado  \\
+{\bfseries{CT07}}  &RDD02  &Validação de expediente e horário de almoço  &Horas: {\ttfamily 8h}, {\ttfamily 12h} (almoço), {\ttfamily 20h}  &Horários bloqueados ({\ttfamily -\/1})  &{\ttfamily teste\+\_\+validar\+\_\+horario}  &Validado  \\
+{\bfseries{CT08}}  &RDD03  &Limite de antecedência de 60 dias  &Dias: {\ttfamily -\/1} (passado) e {\ttfamily 61} (futuro)  &Agendamento bloqueado ({\ttfamily -\/1})  &{\ttfamily teste\+\_\+validar\+\_\+limite\+\_\+agendamento}  &Validado  \\
+{\bfseries{CT09}}  &RF04  &Cálculo de combo com desconto  &Serviços {\ttfamily \{1, 2\}} (Sobrancelha + Corte)  &Total {\ttfamily R\$ 50,00}  &{\ttfamily teste\+\_\+total\+\_\+combo\+\_\+com\+\_\+desconto}  &Validado  \\
+\end{DoxyTable}

@@ -1,0 +1,219 @@
+\doxysection{Referência ao ficheiro main.\+c}
+\hypertarget{main_8c}{}\label{main_8c}\index{main.c@{main.c}}
+
+
+Implementacao das regras de negocio e validacoes do Sistema de Barbearia.  
+
+
+{\ttfamily \+\#include $<$string.\+h$>$}\newline
+\doxysubsubsection*{Funções}
+\begin{DoxyCompactItemize}
+\item 
+int \doxymbox{\hyperlink{main_8c_af56b7812b86f83544c4a2f826454db50}{validar\+\_\+horario}} (int hora)
+\item 
+int \doxymbox{\hyperlink{main_8c_a04df3f6e5ef4b6704337599147c01362}{validar\+\_\+usuario}} (const char cpf\+[$\,$]\+, const char senha\+[$\,$]\+)
+\item 
+double \doxymbox{\hyperlink{main_8c_a327bc6f667bc58d2ff58830e4f47db3d}{preco\+\_\+servico}} (int codigo)
+\item 
+double \doxymbox{\hyperlink{main_8c_aa85914016378b2c449845823fa7cb52d}{calcular\+\_\+total}} (const int codigos\+[$\,$]\+, int quantidade)
+\item 
+int \doxymbox{\hyperlink{main_8c_adf72ff77a13d3433616f2072d0f0eda2}{verificar\+\_\+conflito\+\_\+agenda}} (int barbeiro\+\_\+solicitado, int dia\+\_\+solicitado, int hora\+\_\+solicitada, int barbeiro\+\_\+ocupado, int dia\+\_\+ocupado, int hora\+\_\+ocupada)
+\item 
+int \doxymbox{\hyperlink{main_8c_a3ee8ca88565aa79c733d132fd43b6c8e}{validar\+\_\+limite\+\_\+agendamento}} (int dias\+\_\+antecedencia)
+\item 
+int \doxymbox{\hyperlink{main_8c_af3d6041b56dffd1b9b3f296d9e5192eb}{validar\+\_\+servico\+\_\+cadastro}} (int duracao\+\_\+minutos, double preco, int ativo)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descrição detalhada}
+Implementacao das regras de negocio e validacoes do Sistema de Barbearia. 
+
+\begin{DoxyAuthor}{Autor}
+Davi Paraizo 
+
+Kerlon 
+\end{DoxyAuthor}
+\begin{DoxyDate}{Data}
+2026 
+\end{DoxyDate}
+
+
+Definido no ficheiro \doxymbox{\hyperlink{main_8c_source}{main.\+c}}.
+
+
+
+\label{main_8c_doc-func-members}
+\Hypertarget{main_8c_doc-func-members}
+\doxysubsection{Documentação das funções}
+\Hypertarget{main_8c_aa85914016378b2c449845823fa7cb52d}\index{main.c@{main.c}!calcular\_total@{calcular\_total}}
+\index{calcular\_total@{calcular\_total}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{calcular\_total()}{calcular\_total()}}
+{\footnotesize\ttfamily \label{main_8c_aa85914016378b2c449845823fa7cb52d} 
+double calcular\+\_\+total (\begin{DoxyParamCaption}\item[{const int}]{codigos}{\+[$\,$], }\item[{int}]{quantidade}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{main_8c_source_l00042}{42}} do ficheiro \doxymbox{\hyperlink{main_8c_source}{main.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00042\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00043\ \ \ \ \ \textcolor{keywordflow}{if}\ (quantidade\ <=\ 0\ ||\ codigos\ ==\ NULL)\ \{}
+\DoxyCodeLine{00044\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ 0.0;}
+\DoxyCodeLine{00045\ \ \ \ \ \}}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00047\ \ \ \ \ \textcolor{keywordtype}{double}\ total\ =\ 0.0;}
+\DoxyCodeLine{00048\ \ \ \ \ \textcolor{keywordtype}{int}\ tem\_sobrancelha\ =\ 0;}
+\DoxyCodeLine{00049\ \ \ \ \ \textcolor{keywordtype}{int}\ tem\_corte\ =\ 0;}
+\DoxyCodeLine{00050\ }
+\DoxyCodeLine{00051\ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ quantidade;\ i++)\ \{}
+\DoxyCodeLine{00052\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ p\ =\ \doxymbox{\hyperlink{main_8c_a327bc6f667bc58d2ff58830e4f47db3d}{preco\_servico}}(codigos[i]);}
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (p\ <\ 0)\ \{}
+\DoxyCodeLine{00054\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1.0;}
+\DoxyCodeLine{00055\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00056\ \ \ \ \ \ \ \ \ total\ +=\ p;}
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (codigos[i]\ ==\ 1)\ tem\_sobrancelha++;}
+\DoxyCodeLine{00058\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (codigos[i]\ ==\ 2)\ tem\_corte++;}
+\DoxyCodeLine{00059\ \ \ \ \ \}}
+\DoxyCodeLine{00060\ }
+\DoxyCodeLine{00061\ \ \ \ \ \textcolor{comment}{/*\ Desconto\ de\ combo:\ Sobrancelha\ (25)\ +\ Corte\ (35)\ =\ 60\ -\/>\ 50\ */}}
+\DoxyCodeLine{00062\ \ \ \ \ \textcolor{keywordflow}{if}\ (quantidade\ ==\ 2\ \&\&\ tem\_sobrancelha\ ==\ 1\ \&\&\ tem\_corte\ ==\ 1)\ \{}
+\DoxyCodeLine{00063\ \ \ \ \ \ \ \ \ total\ -\/=\ 10.0;}
+\DoxyCodeLine{00064\ \ \ \ \ \}}
+\DoxyCodeLine{00065\ }
+\DoxyCodeLine{00066\ \ \ \ \ \textcolor{keywordflow}{return}\ total;}
+\DoxyCodeLine{00067\ \}}
+
+\end{DoxyCode}
+\Hypertarget{main_8c_a327bc6f667bc58d2ff58830e4f47db3d}\index{main.c@{main.c}!preco\_servico@{preco\_servico}}
+\index{preco\_servico@{preco\_servico}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{preco\_servico()}{preco\_servico()}}
+{\footnotesize\ttfamily \label{main_8c_a327bc6f667bc58d2ff58830e4f47db3d} 
+double preco\+\_\+servico (\begin{DoxyParamCaption}\item[{int}]{codigo}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{main_8c_source_l00031}{31}} do ficheiro \doxymbox{\hyperlink{main_8c_source}{main.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00031\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keywordflow}{switch}\ (codigo)\ \{}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 1:\ \textcolor{keywordflow}{return}\ 25.0;\ \ \textcolor{comment}{/*\ Sobrancelha\ */}}
+\DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 2:\ \textcolor{keywordflow}{return}\ 35.0;\ \ \textcolor{comment}{/*\ Corte\ */}}
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 3:\ \textcolor{keywordflow}{return}\ 25.0;\ \ \textcolor{comment}{/*\ Barba\ */}}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 4:\ \textcolor{keywordflow}{return}\ 50.0;\ \ \textcolor{comment}{/*\ Combo\ */}}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 5:\ \textcolor{keywordflow}{return}\ 120.0;\ \textcolor{comment}{/*\ Plano\ Mensal\ */}}
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \textcolor{keywordflow}{return}\ -\/1.0;}
+\DoxyCodeLine{00039\ \ \ \ \ \}}
+\DoxyCodeLine{00040\ \}}
+
+\end{DoxyCode}
+\Hypertarget{main_8c_af56b7812b86f83544c4a2f826454db50}\index{main.c@{main.c}!validar\_horario@{validar\_horario}}
+\index{validar\_horario@{validar\_horario}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{validar\_horario()}{validar\_horario()}}
+{\footnotesize\ttfamily \label{main_8c_af56b7812b86f83544c4a2f826454db50} 
+int validar\+\_\+horario (\begin{DoxyParamCaption}\item[{int}]{hora}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{main_8c_source_l00011}{11}} do ficheiro \doxymbox{\hyperlink{main_8c_source}{main.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00011\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00012\ \ \ \ \ \textcolor{keywordflow}{if}\ (hora\ <\ 9\ ||\ hora\ >\ 19\ ||\ hora\ ==\ 12)\ \{}
+\DoxyCodeLine{00013\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{00014\ \ \ \ \ \}}
+\DoxyCodeLine{00015\ \ \ \ \ \textcolor{keywordflow}{return}\ 1;}
+\DoxyCodeLine{00016\ \}}
+
+\end{DoxyCode}
+\Hypertarget{main_8c_a3ee8ca88565aa79c733d132fd43b6c8e}\index{main.c@{main.c}!validar\_limite\_agendamento@{validar\_limite\_agendamento}}
+\index{validar\_limite\_agendamento@{validar\_limite\_agendamento}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{validar\_limite\_agendamento()}{validar\_limite\_agendamento()}}
+{\footnotesize\ttfamily \label{main_8c_a3ee8ca88565aa79c733d132fd43b6c8e} 
+int validar\+\_\+limite\+\_\+agendamento (\begin{DoxyParamCaption}\item[{int}]{dias\+\_\+antecedencia}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{main_8c_source_l00079}{79}} do ficheiro \doxymbox{\hyperlink{main_8c_source}{main.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00079\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00080\ \ \ \ \ \textcolor{keywordflow}{if}\ (dias\_antecedencia\ <\ 0\ ||\ dias\_antecedencia\ >\ 60)\ \{}
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{00082\ \ \ \ \ \}}
+\DoxyCodeLine{00083\ \ \ \ \ \textcolor{keywordflow}{return}\ 1;}
+\DoxyCodeLine{00084\ \}}
+
+\end{DoxyCode}
+\Hypertarget{main_8c_af3d6041b56dffd1b9b3f296d9e5192eb}\index{main.c@{main.c}!validar\_servico\_cadastro@{validar\_servico\_cadastro}}
+\index{validar\_servico\_cadastro@{validar\_servico\_cadastro}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{validar\_servico\_cadastro()}{validar\_servico\_cadastro()}}
+{\footnotesize\ttfamily \label{main_8c_af3d6041b56dffd1b9b3f296d9e5192eb} 
+int validar\+\_\+servico\+\_\+cadastro (\begin{DoxyParamCaption}\item[{int}]{duracao\+\_\+minutos}{, }\item[{double}]{preco}{, }\item[{int}]{ativo}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{main_8c_source_l00086}{86}} do ficheiro \doxymbox{\hyperlink{main_8c_source}{main.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00086\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00087\ \ \ \ \ \textcolor{keywordflow}{if}\ (duracao\_minutos\ <=\ 0\ ||\ preco\ <=\ 0.0\ ||\ ativo\ !=\ 1)\ \{}
+\DoxyCodeLine{00088\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{00089\ \ \ \ \ \}}
+\DoxyCodeLine{00090\ \ \ \ \ \textcolor{keywordflow}{return}\ 1;}
+\DoxyCodeLine{00091\ \}}
+
+\end{DoxyCode}
+\Hypertarget{main_8c_a04df3f6e5ef4b6704337599147c01362}\index{main.c@{main.c}!validar\_usuario@{validar\_usuario}}
+\index{validar\_usuario@{validar\_usuario}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{validar\_usuario()}{validar\_usuario()}}
+{\footnotesize\ttfamily \label{main_8c_a04df3f6e5ef4b6704337599147c01362} 
+int validar\+\_\+usuario (\begin{DoxyParamCaption}\item[{const char}]{cpf}{\+[$\,$], }\item[{const char}]{senha}{\+[$\,$]}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{main_8c_source_l00018}{18}} do ficheiro \doxymbox{\hyperlink{main_8c_source}{main.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00018\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00019\ \ \ \ \ \textcolor{keywordflow}{if}\ (cpf\ ==\ NULL\ ||\ senha\ ==\ NULL)\ \{}
+\DoxyCodeLine{00020\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{00021\ \ \ \ \ \}}
+\DoxyCodeLine{00022\ \ \ \ \ \textcolor{keywordflow}{if}\ (strlen(cpf)\ !=\ 11)\ \{}
+\DoxyCodeLine{00023\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{00024\ \ \ \ \ \}}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordflow}{if}\ (strlen(senha)\ <\ 8)\ \{}
+\DoxyCodeLine{00026\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{00027\ \ \ \ \ \}}
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keywordflow}{return}\ 1;}
+\DoxyCodeLine{00029\ \}}
+
+\end{DoxyCode}
+\Hypertarget{main_8c_adf72ff77a13d3433616f2072d0f0eda2}\index{main.c@{main.c}!verificar\_conflito\_agenda@{verificar\_conflito\_agenda}}
+\index{verificar\_conflito\_agenda@{verificar\_conflito\_agenda}!main.c@{main.c}}
+\doxysubsubsection{\texorpdfstring{verificar\_conflito\_agenda()}{verificar\_conflito\_agenda()}}
+{\footnotesize\ttfamily \label{main_8c_adf72ff77a13d3433616f2072d0f0eda2} 
+int verificar\+\_\+conflito\+\_\+agenda (\begin{DoxyParamCaption}\item[{int}]{barbeiro\+\_\+solicitado}{, }\item[{int}]{dia\+\_\+solicitado}{, }\item[{int}]{hora\+\_\+solicitada}{, }\item[{int}]{barbeiro\+\_\+ocupado}{, }\item[{int}]{dia\+\_\+ocupado}{, }\item[{int}]{hora\+\_\+ocupada}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{main_8c_source_l00069}{69}} do ficheiro \doxymbox{\hyperlink{main_8c_source}{main.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00070\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00071\ \ \ \ \ \textcolor{keywordflow}{if}\ (barbeiro\_solicitado\ ==\ barbeiro\_ocupado\ \&\&}
+\DoxyCodeLine{00072\ \ \ \ \ \ \ \ \ dia\_solicitado\ ==\ dia\_ocupado\ \&\&}
+\DoxyCodeLine{00073\ \ \ \ \ \ \ \ \ hora\_solicitada\ ==\ hora\_ocupada)\ \{}
+\DoxyCodeLine{00074\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{00075\ \ \ \ \ \}}
+\DoxyCodeLine{00076\ \ \ \ \ \textcolor{keywordflow}{return}\ 1;}
+\DoxyCodeLine{00077\ \}}
+
+\end{DoxyCode}
