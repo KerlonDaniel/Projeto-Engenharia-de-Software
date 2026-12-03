@@ -1,0 +1,596 @@
+\doxysection{Referência ao ficheiro Teste\+Projeto\+Barbearia.\+c}
+\hypertarget{_teste_projeto_barbearia_8c}{}\label{_teste_projeto_barbearia_8c}\index{TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}}
+
+
+Suite Unificada de Testes Unitarios do Sistema de Barbearia com Min\+Unit.  
+
+
+{\ttfamily \+\#include $<$stdio.\+h$>$}\newline
+{\ttfamily \+\#include $<$locale.\+h$>$}\newline
+{\ttfamily \+\#include "{}minunit.\+h"{}}\newline
+\doxysubsubsection*{Funções}
+\begin{DoxyCompactItemize}
+\item 
+int \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_af56b7812b86f83544c4a2f826454db50}{validar\+\_\+horario}} (int hora)
+\item 
+int \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_a04df3f6e5ef4b6704337599147c01362}{validar\+\_\+usuario}} (const char cpf\+[$\,$]\+, const char senha\+[$\,$]\+)
+\item 
+double \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_a327bc6f667bc58d2ff58830e4f47db3d}{preco\+\_\+servico}} (int codigo)
+\item 
+double \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_aa85914016378b2c449845823fa7cb52d}{calcular\+\_\+total}} (const int codigos\+[$\,$]\+, int quantidade)
+\item 
+int \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_adf72ff77a13d3433616f2072d0f0eda2}{verificar\+\_\+conflito\+\_\+agenda}} (int barbeiro\+\_\+solicitado, int dia\+\_\+solicitado, int hora\+\_\+solicitada, int barbeiro\+\_\+ocupado, int dia\+\_\+ocupado, int hora\+\_\+ocupada)
+\item 
+int \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_a3ee8ca88565aa79c733d132fd43b6c8e}{validar\+\_\+limite\+\_\+agendamento}} (int dias\+\_\+antecedencia)
+\item 
+int \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_af3d6041b56dffd1b9b3f296d9e5192eb}{validar\+\_\+servico\+\_\+cadastro}} (int duracao\+\_\+minutos, double preco, int ativo)
+\item 
+\doxymbox{\hyperlink{_teste_projeto_barbearia_8c_a50d16feb176efc61dc62ace5f5e89e55}{MU\+\_\+\+TEST}} (teste\+\_\+preco\+\_\+servico)
+\item 
+\doxymbox{\hyperlink{_teste_projeto_barbearia_8c_a55c3b1665fa473d132dc0c3a32279f13}{MU\+\_\+\+TEST}} (teste\+\_\+preco\+\_\+erro)
+\item 
+\doxymbox{\hyperlink{_teste_projeto_barbearia_8c_a2bbe699c50510f6c1ff8b7920d1c1ad2}{MU\+\_\+\+TEST}} (teste\+\_\+calcular\+\_\+servicos)
+\item 
+\doxymbox{\hyperlink{_teste_projeto_barbearia_8c_a63981699df238c551ff6bac02ddc457b}{MU\+\_\+\+TEST}} (teste\+\_\+calcular\+\_\+erro)
+\item 
+\doxymbox{\hyperlink{_teste_projeto_barbearia_8c_afca7ef8bfeeaf3ab58e757ed22d3d9ff}{MU\+\_\+\+TEST}} (teste\+\_\+total\+\_\+sem\+\_\+desconto)
+\item 
+\doxymbox{\hyperlink{_teste_projeto_barbearia_8c_a3eb63d82429e875cae7c1d1bc58454a1}{MU\+\_\+\+TEST}} (teste\+\_\+total\+\_\+combo\+\_\+com\+\_\+desconto)
+\item 
+\doxymbox{\hyperlink{_teste_projeto_barbearia_8c_a6e099762eb60ca6a78159b19218366bc}{MU\+\_\+\+TEST}} (teste\+\_\+tres\+\_\+servicos\+\_\+com\+\_\+desconto)
+\item 
+\doxymbox{\hyperlink{_teste_projeto_barbearia_8c_ac20e4fe0d29d8405e4c86a31982865b9}{MU\+\_\+\+TEST}} (teste\+\_\+total\+\_\+invertido)
+\item 
+\doxymbox{\hyperlink{_teste_projeto_barbearia_8c_a7a4021cb565714e76b1f82ebb6648add}{MU\+\_\+\+TEST}} (teste\+\_\+total\+\_\+servico\+\_\+repetido)
+\item 
+\doxymbox{\hyperlink{_teste_projeto_barbearia_8c_a9d4625274c5744c015f3ef33627bfb1e}{MU\+\_\+\+TEST}} (teste\+\_\+total\+\_\+lista\+\_\+vazia)
+\item 
+\doxymbox{\hyperlink{_teste_projeto_barbearia_8c_a1e95b8d6d541b6a30dd2ee4382a08881}{MU\+\_\+\+TEST}} (teste\+\_\+validar\+\_\+horario)
+\item 
+\doxymbox{\hyperlink{_teste_projeto_barbearia_8c_a3325c8257e9f1e917f7cf5a7321cb447}{MU\+\_\+\+TEST}} (teste\+\_\+validar\+\_\+usuario)
+\item 
+\doxymbox{\hyperlink{_teste_projeto_barbearia_8c_a9e9a8e7c245efb6b13864fcadd09fc41}{MU\+\_\+\+TEST}} (teste\+\_\+verificar\+\_\+conflito\+\_\+agenda)
+\item 
+\doxymbox{\hyperlink{_teste_projeto_barbearia_8c_abae6b5496b2059a8446fe7f27dc0a7ad}{MU\+\_\+\+TEST}} (teste\+\_\+validar\+\_\+limite\+\_\+agendamento)
+\item 
+\doxymbox{\hyperlink{_teste_projeto_barbearia_8c_a434038a4e459f15967c76091c320145f}{MU\+\_\+\+TEST}} (teste\+\_\+validar\+\_\+servico\+\_\+cadastro)
+\item 
+\doxymbox{\hyperlink{_teste_projeto_barbearia_8c_a2f093aa9a6933b60da9651de479e2c50}{MU\+\_\+\+TEST\+\_\+\+SUITE}} (teste\+\_\+suite)
+\item 
+int \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_ae66f6b31b5ad750f1fe042a706a4e3d4}{main}} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Descrição detalhada}
+Suite Unificada de Testes Unitarios do Sistema de Barbearia com Min\+Unit. 
+
+Reune todos os testes unitarios da equipe (precos, combos, casos de borda de lista, validacao de usuario, horarios, conflitos de agenda, limite de 60 dias e validacao de servicos ativos).
+
+\begin{DoxyAuthor}{Autor}
+Davi Paraizo 
+
+Kerlon
+\end{DoxyAuthor}
+\begin{DoxyDate}{Data}
+2026 
+\end{DoxyDate}
+\begin{DoxyVersion}{Versão}
+1.\+2.\+0 
+\end{DoxyVersion}
+
+
+Definido no ficheiro \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source}{Teste\+Projeto\+Barbearia.\+c}}.
+
+
+
+\label{_teste_projeto_barbearia_8c_doc-func-members}
+\Hypertarget{_teste_projeto_barbearia_8c_doc-func-members}
+\doxysubsection{Documentação das funções}
+\Hypertarget{_teste_projeto_barbearia_8c_aa85914016378b2c449845823fa7cb52d}\index{TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}!calcular\_total@{calcular\_total}}
+\index{calcular\_total@{calcular\_total}!TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}}
+\doxysubsubsection{\texorpdfstring{calcular\_total()}{calcular\_total()}}
+{\footnotesize\ttfamily \label{_teste_projeto_barbearia_8c_aa85914016378b2c449845823fa7cb52d} 
+double calcular\+\_\+total (\begin{DoxyParamCaption}\item[{const int}]{codigos}{\+[$\,$], }\item[{int}]{quantidade}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{main_8c_source_l00042}{42}} do ficheiro \doxymbox{\hyperlink{main_8c_source}{main.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00042\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00043\ \ \ \ \ \textcolor{keywordflow}{if}\ (quantidade\ <=\ 0\ ||\ codigos\ ==\ NULL)\ \{}
+\DoxyCodeLine{00044\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ 0.0;}
+\DoxyCodeLine{00045\ \ \ \ \ \}}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00047\ \ \ \ \ \textcolor{keywordtype}{double}\ total\ =\ 0.0;}
+\DoxyCodeLine{00048\ \ \ \ \ \textcolor{keywordtype}{int}\ tem\_sobrancelha\ =\ 0;}
+\DoxyCodeLine{00049\ \ \ \ \ \textcolor{keywordtype}{int}\ tem\_corte\ =\ 0;}
+\DoxyCodeLine{00050\ }
+\DoxyCodeLine{00051\ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ quantidade;\ i++)\ \{}
+\DoxyCodeLine{00052\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ p\ =\ \doxymbox{\hyperlink{main_8c_a327bc6f667bc58d2ff58830e4f47db3d}{preco\_servico}}(codigos[i]);}
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (p\ <\ 0)\ \{}
+\DoxyCodeLine{00054\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1.0;}
+\DoxyCodeLine{00055\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00056\ \ \ \ \ \ \ \ \ total\ +=\ p;}
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (codigos[i]\ ==\ 1)\ tem\_sobrancelha++;}
+\DoxyCodeLine{00058\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (codigos[i]\ ==\ 2)\ tem\_corte++;}
+\DoxyCodeLine{00059\ \ \ \ \ \}}
+\DoxyCodeLine{00060\ }
+\DoxyCodeLine{00061\ \ \ \ \ \textcolor{comment}{/*\ Desconto\ de\ combo:\ Sobrancelha\ (25)\ +\ Corte\ (35)\ =\ 60\ -\/>\ 50\ */}}
+\DoxyCodeLine{00062\ \ \ \ \ \textcolor{keywordflow}{if}\ (quantidade\ ==\ 2\ \&\&\ tem\_sobrancelha\ ==\ 1\ \&\&\ tem\_corte\ ==\ 1)\ \{}
+\DoxyCodeLine{00063\ \ \ \ \ \ \ \ \ total\ -\/=\ 10.0;}
+\DoxyCodeLine{00064\ \ \ \ \ \}}
+\DoxyCodeLine{00065\ }
+\DoxyCodeLine{00066\ \ \ \ \ \textcolor{keywordflow}{return}\ total;}
+\DoxyCodeLine{00067\ \}}
+
+\end{DoxyCode}
+\Hypertarget{_teste_projeto_barbearia_8c_ae66f6b31b5ad750f1fe042a706a4e3d4}\index{TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}!main@{main}}
+\index{main@{main}!TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}}
+\doxysubsubsection{\texorpdfstring{main()}{main()}}
+{\footnotesize\ttfamily \label{_teste_projeto_barbearia_8c_ae66f6b31b5ad750f1fe042a706a4e3d4} 
+int main (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source_l00141}{141}} do ficheiro \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source}{Teste\+Projeto\+Barbearia.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00141\ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00142\ \ \ \ \ setlocale(LC\_CTYPE,\textcolor{stringliteral}{"{}Portuguese"{}});}
+\DoxyCodeLine{00143\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_aad428a6898cbb4df147fb2004eef052d}{MU\_RUN\_SUITE}}(teste\_suite);}
+\DoxyCodeLine{00144\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a34507ed892909d3f420ebe93a6ad9975}{MU\_REPORT}}();}
+\DoxyCodeLine{00145\ \ \ \ \ \textcolor{keywordflow}{return}\ \doxymbox{\hyperlink{minunit_8h_afa40e44f2c8a0afb36acface769ab13d}{MU\_EXIT\_CODE}};}
+\DoxyCodeLine{00146\ \}}
+
+\end{DoxyCode}
+\Hypertarget{_teste_projeto_barbearia_8c_a63981699df238c551ff6bac02ddc457b}\index{TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}!MU\_TEST@{MU\_TEST}}
+\index{MU\_TEST@{MU\_TEST}!TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}}
+\doxysubsubsection{\texorpdfstring{MU\_TEST()}{MU\_TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [1/15]}}
+{\footnotesize\ttfamily \label{_teste_projeto_barbearia_8c_a63981699df238c551ff6bac02ddc457b} 
+MU\+\_\+\+TEST (\begin{DoxyParamCaption}\item[{teste\+\_\+calcular\+\_\+erro}]{}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source_l00048}{48}} do ficheiro \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source}{Teste\+Projeto\+Barbearia.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00048\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00049\ \ \ \ \ \textcolor{keywordtype}{int}\ servicos[]\ =\ \{1,\ 99\};}
+\DoxyCodeLine{00050\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_aa85914016378b2c449845823fa7cb52d}{calcular\_total}}(servicos,\ 2)\ ==\ -\/1,\ \textcolor{stringliteral}{"{}Erro\ ao\ somar\ servicos\ invalidos"{}});}
+\DoxyCodeLine{00051\ \}}
+
+\end{DoxyCode}
+\Hypertarget{_teste_projeto_barbearia_8c_a2bbe699c50510f6c1ff8b7920d1c1ad2}\index{TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}!MU\_TEST@{MU\_TEST}}
+\index{MU\_TEST@{MU\_TEST}!TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}}
+\doxysubsubsection{\texorpdfstring{MU\_TEST()}{MU\_TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [2/15]}}
+{\footnotesize\ttfamily \label{_teste_projeto_barbearia_8c_a2bbe699c50510f6c1ff8b7920d1c1ad2} 
+MU\+\_\+\+TEST (\begin{DoxyParamCaption}\item[{teste\+\_\+calcular\+\_\+servicos}]{}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source_l00043}{43}} do ficheiro \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source}{Teste\+Projeto\+Barbearia.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00043\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00044\ \ \ \ \ \textcolor{keywordtype}{int}\ servicos[]\ =\ \{1,\ 2\};\ }
+\DoxyCodeLine{00045\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_aa85914016378b2c449845823fa7cb52d}{calcular\_total}}(servicos,\ 2)\ ==\ 50,\ \textcolor{stringliteral}{"{}Erro\ na\ soma\ dos\ servicos\ com\ combo"{}});}
+\DoxyCodeLine{00046\ \}}
+
+\end{DoxyCode}
+\Hypertarget{_teste_projeto_barbearia_8c_a55c3b1665fa473d132dc0c3a32279f13}\index{TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}!MU\_TEST@{MU\_TEST}}
+\index{MU\_TEST@{MU\_TEST}!TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}}
+\doxysubsubsection{\texorpdfstring{MU\_TEST()}{MU\_TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [3/15]}}
+{\footnotesize\ttfamily \label{_teste_projeto_barbearia_8c_a55c3b1665fa473d132dc0c3a32279f13} 
+MU\+\_\+\+TEST (\begin{DoxyParamCaption}\item[{teste\+\_\+preco\+\_\+erro}]{}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source_l00038}{38}} do ficheiro \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source}{Teste\+Projeto\+Barbearia.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00039\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_a327bc6f667bc58d2ff58830e4f47db3d}{preco\_servico}}(0)==-\/1,\ \textcolor{stringliteral}{"{}Erro\ ao\ consultar\ o\ preco\ do\ servico\ (0)"{}});}
+\DoxyCodeLine{00040\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_a327bc6f667bc58d2ff58830e4f47db3d}{preco\_servico}}(99)==-\/1,\ \textcolor{stringliteral}{"{}Erro\ ao\ consultar\ o\ preco\ do\ servico\ (99)"{}});}
+\DoxyCodeLine{00041\ \}}
+
+\end{DoxyCode}
+\Hypertarget{_teste_projeto_barbearia_8c_a50d16feb176efc61dc62ace5f5e89e55}\index{TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}!MU\_TEST@{MU\_TEST}}
+\index{MU\_TEST@{MU\_TEST}!TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}}
+\doxysubsubsection{\texorpdfstring{MU\_TEST()}{MU\_TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [4/15]}}
+{\footnotesize\ttfamily \label{_teste_projeto_barbearia_8c_a50d16feb176efc61dc62ace5f5e89e55} 
+MU\+\_\+\+TEST (\begin{DoxyParamCaption}\item[{teste\+\_\+preco\+\_\+servico}]{}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source_l00030}{30}} do ficheiro \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source}{Teste\+Projeto\+Barbearia.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00030\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00031\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_a327bc6f667bc58d2ff58830e4f47db3d}{preco\_servico}}(1)==25,\ \textcolor{stringliteral}{"{}Erro\ no\ preco\ da\ sobrancelha"{}});}
+\DoxyCodeLine{00032\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_a327bc6f667bc58d2ff58830e4f47db3d}{preco\_servico}}(2)==35,\ \textcolor{stringliteral}{"{}Erro\ no\ preco\ do\ corte"{}});}
+\DoxyCodeLine{00033\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_a327bc6f667bc58d2ff58830e4f47db3d}{preco\_servico}}(3)==25,\ \textcolor{stringliteral}{"{}Erro\ no\ preco\ da\ barba"{}});}
+\DoxyCodeLine{00034\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_a327bc6f667bc58d2ff58830e4f47db3d}{preco\_servico}}(4)==50,\ \textcolor{stringliteral}{"{}Erro\ no\ preco\ do\ Combo"{}});}
+\DoxyCodeLine{00035\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_a327bc6f667bc58d2ff58830e4f47db3d}{preco\_servico}}(5)==120,\ \textcolor{stringliteral}{"{}Erro\ no\ preco\ do\ plano"{}});}
+\DoxyCodeLine{00036\ \}}
+
+\end{DoxyCode}
+\Hypertarget{_teste_projeto_barbearia_8c_a3eb63d82429e875cae7c1d1bc58454a1}\index{TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}!MU\_TEST@{MU\_TEST}}
+\index{MU\_TEST@{MU\_TEST}!TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}}
+\doxysubsubsection{\texorpdfstring{MU\_TEST()}{MU\_TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [5/15]}}
+{\footnotesize\ttfamily \label{_teste_projeto_barbearia_8c_a3eb63d82429e875cae7c1d1bc58454a1} 
+MU\+\_\+\+TEST (\begin{DoxyParamCaption}\item[{teste\+\_\+total\+\_\+combo\+\_\+com\+\_\+desconto}]{}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source_l00058}{58}} do ficheiro \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source}{Teste\+Projeto\+Barbearia.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00058\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00059\ \ \ \ \ \textcolor{keywordtype}{int}\ servicos[]\ =\ \{1,\ 2\};}
+\DoxyCodeLine{00060\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_aa85914016378b2c449845823fa7cb52d}{calcular\_total}}(servicos,\ 2)\ ==\ 50,\ \textcolor{stringliteral}{"{}Erro\ no\ combo\ sobrancelha\ +\ corte\ com\ desconto"{}});}
+\DoxyCodeLine{00061\ \}}
+
+\end{DoxyCode}
+\Hypertarget{_teste_projeto_barbearia_8c_ac20e4fe0d29d8405e4c86a31982865b9}\index{TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}!MU\_TEST@{MU\_TEST}}
+\index{MU\_TEST@{MU\_TEST}!TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}}
+\doxysubsubsection{\texorpdfstring{MU\_TEST()}{MU\_TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [6/15]}}
+{\footnotesize\ttfamily \label{_teste_projeto_barbearia_8c_ac20e4fe0d29d8405e4c86a31982865b9} 
+MU\+\_\+\+TEST (\begin{DoxyParamCaption}\item[{teste\+\_\+total\+\_\+invertido}]{}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source_l00068}{68}} do ficheiro \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source}{Teste\+Projeto\+Barbearia.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00068\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00069\ \ \ \ \ \textcolor{keywordtype}{int}\ servicos[]\ =\ \{2,\ 1\};}
+\DoxyCodeLine{00070\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_aa85914016378b2c449845823fa7cb52d}{calcular\_total}}(servicos,\ 2)\ ==\ 50,\ \textcolor{stringliteral}{"{}Erro\ no\ combo\ invertido\ \{2,\ 1\}"{}});}
+\DoxyCodeLine{00071\ \}}
+
+\end{DoxyCode}
+\Hypertarget{_teste_projeto_barbearia_8c_a9d4625274c5744c015f3ef33627bfb1e}\index{TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}!MU\_TEST@{MU\_TEST}}
+\index{MU\_TEST@{MU\_TEST}!TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}}
+\doxysubsubsection{\texorpdfstring{MU\_TEST()}{MU\_TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [7/15]}}
+{\footnotesize\ttfamily \label{_teste_projeto_barbearia_8c_a9d4625274c5744c015f3ef33627bfb1e} 
+MU\+\_\+\+TEST (\begin{DoxyParamCaption}\item[{teste\+\_\+total\+\_\+lista\+\_\+vazia}]{}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source_l00078}{78}} do ficheiro \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source}{Teste\+Projeto\+Barbearia.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00078\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00079\ \ \ \ \ \textcolor{keywordtype}{int}\ servicos[]\ =\ \{0\};}
+\DoxyCodeLine{00080\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_aa85914016378b2c449845823fa7cb52d}{calcular\_total}}(servicos,\ 0)\ ==\ 0,\ \textcolor{stringliteral}{"{}Erro\ no\ calculo\ de\ lista\ vazia"{}});}
+\DoxyCodeLine{00081\ \}}
+
+\end{DoxyCode}
+\Hypertarget{_teste_projeto_barbearia_8c_afca7ef8bfeeaf3ab58e757ed22d3d9ff}\index{TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}!MU\_TEST@{MU\_TEST}}
+\index{MU\_TEST@{MU\_TEST}!TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}}
+\doxysubsubsection{\texorpdfstring{MU\_TEST()}{MU\_TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [8/15]}}
+{\footnotesize\ttfamily \label{_teste_projeto_barbearia_8c_afca7ef8bfeeaf3ab58e757ed22d3d9ff} 
+MU\+\_\+\+TEST (\begin{DoxyParamCaption}\item[{teste\+\_\+total\+\_\+sem\+\_\+desconto}]{}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source_l00053}{53}} do ficheiro \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source}{Teste\+Projeto\+Barbearia.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00054\ \ \ \ \ \textcolor{keywordtype}{int}\ servicos[]\ =\ \{2,\ 3\};}
+\DoxyCodeLine{00055\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_aa85914016378b2c449845823fa7cb52d}{calcular\_total}}(servicos,\ 2)\ ==\ 60,\ \textcolor{stringliteral}{"{}Erro\ no\ calculo\ sem\ desconto\ (corte\ +\ barba)"{}});}
+\DoxyCodeLine{00056\ \}}
+
+\end{DoxyCode}
+\Hypertarget{_teste_projeto_barbearia_8c_a7a4021cb565714e76b1f82ebb6648add}\index{TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}!MU\_TEST@{MU\_TEST}}
+\index{MU\_TEST@{MU\_TEST}!TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}}
+\doxysubsubsection{\texorpdfstring{MU\_TEST()}{MU\_TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [9/15]}}
+{\footnotesize\ttfamily \label{_teste_projeto_barbearia_8c_a7a4021cb565714e76b1f82ebb6648add} 
+MU\+\_\+\+TEST (\begin{DoxyParamCaption}\item[{teste\+\_\+total\+\_\+servico\+\_\+repetido}]{}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source_l00073}{73}} do ficheiro \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source}{Teste\+Projeto\+Barbearia.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00073\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00074\ \ \ \ \ \textcolor{keywordtype}{int}\ servicos[]\ =\ \{2,\ 2\};}
+\DoxyCodeLine{00075\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_aa85914016378b2c449845823fa7cb52d}{calcular\_total}}(servicos,\ 2)\ ==\ 70,\ \textcolor{stringliteral}{"{}Erro\ no\ calculo\ de\ servico\ repetido"{}});}
+\DoxyCodeLine{00076\ \}}
+
+\end{DoxyCode}
+\Hypertarget{_teste_projeto_barbearia_8c_a6e099762eb60ca6a78159b19218366bc}\index{TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}!MU\_TEST@{MU\_TEST}}
+\index{MU\_TEST@{MU\_TEST}!TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}}
+\doxysubsubsection{\texorpdfstring{MU\_TEST()}{MU\_TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [10/15]}}
+{\footnotesize\ttfamily \label{_teste_projeto_barbearia_8c_a6e099762eb60ca6a78159b19218366bc} 
+MU\+\_\+\+TEST (\begin{DoxyParamCaption}\item[{teste\+\_\+tres\+\_\+servicos\+\_\+com\+\_\+desconto}]{}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source_l00063}{63}} do ficheiro \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source}{Teste\+Projeto\+Barbearia.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00063\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00064\ \ \ \ \ \textcolor{keywordtype}{int}\ servicos[]\ =\ \{1,\ 2,\ 3\};}
+\DoxyCodeLine{00065\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_aa85914016378b2c449845823fa7cb52d}{calcular\_total}}(servicos,\ 3)\ ==\ 75,\ \textcolor{stringliteral}{"{}Erro\ no\ calculo\ de\ 3\ servicos\ com\ desconto"{}});}
+\DoxyCodeLine{00066\ \}}
+
+\end{DoxyCode}
+\Hypertarget{_teste_projeto_barbearia_8c_a1e95b8d6d541b6a30dd2ee4382a08881}\index{TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}!MU\_TEST@{MU\_TEST}}
+\index{MU\_TEST@{MU\_TEST}!TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}}
+\doxysubsubsection{\texorpdfstring{MU\_TEST()}{MU\_TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [11/15]}}
+{\footnotesize\ttfamily \label{_teste_projeto_barbearia_8c_a1e95b8d6d541b6a30dd2ee4382a08881} 
+MU\+\_\+\+TEST (\begin{DoxyParamCaption}\item[{teste\+\_\+validar\+\_\+horario}]{}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source_l00084}{84}} do ficheiro \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source}{Teste\+Projeto\+Barbearia.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00084\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00085\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_af56b7812b86f83544c4a2f826454db50}{validar\_horario}}(8)==-\/1,\ \textcolor{stringliteral}{"{}Erro\ deveria\ bloquear\ horario\ antes\ do\ expediente"{}});}
+\DoxyCodeLine{00086\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_af56b7812b86f83544c4a2f826454db50}{validar\_horario}}(9)==1,\ \textcolor{stringliteral}{"{}Erro\ deveria\ aceitar\ horario\ de\ abertura\ (9h)"{}});}
+\DoxyCodeLine{00087\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_af56b7812b86f83544c4a2f826454db50}{validar\_horario}}(10)==1,\ \textcolor{stringliteral}{"{}Erro\ deveria\ aceitar\ horario\ disponivel"{}});}
+\DoxyCodeLine{00088\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_af56b7812b86f83544c4a2f826454db50}{validar\_horario}}(12)==-\/1,\ \textcolor{stringliteral}{"{}Erro\ deveria\ bloquear\ horario\ de\ almoco"{}});}
+\DoxyCodeLine{00089\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_af56b7812b86f83544c4a2f826454db50}{validar\_horario}}(19)==1,\ \textcolor{stringliteral}{"{}Erro\ deveria\ aceitar\ ultimo\ horario\ do\ expediente\ (19h)"{}});}
+\DoxyCodeLine{00090\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_af56b7812b86f83544c4a2f826454db50}{validar\_horario}}(20)==-\/1,\ \textcolor{stringliteral}{"{}Erro\ deveria\ bloquear\ horario\ depois\ do\ expediente"{}});}
+\DoxyCodeLine{00091\ \}}
+
+\end{DoxyCode}
+\Hypertarget{_teste_projeto_barbearia_8c_abae6b5496b2059a8446fe7f27dc0a7ad}\index{TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}!MU\_TEST@{MU\_TEST}}
+\index{MU\_TEST@{MU\_TEST}!TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}}
+\doxysubsubsection{\texorpdfstring{MU\_TEST()}{MU\_TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [12/15]}}
+{\footnotesize\ttfamily \label{_teste_projeto_barbearia_8c_abae6b5496b2059a8446fe7f27dc0a7ad} 
+MU\+\_\+\+TEST (\begin{DoxyParamCaption}\item[{teste\+\_\+validar\+\_\+limite\+\_\+agendamento}]{}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source_l00109}{109}} do ficheiro \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source}{Teste\+Projeto\+Barbearia.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00109\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00110\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_a3ee8ca88565aa79c733d132fd43b6c8e}{validar\_limite\_agendamento}}(0)\ ==\ 1,\ \textcolor{stringliteral}{"{}Erro\ deveria\ permitir\ agendamento\ para\ o\ mesmo\ dia"{}});}
+\DoxyCodeLine{00111\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_a3ee8ca88565aa79c733d132fd43b6c8e}{validar\_limite\_agendamento}}(60)\ ==\ 1,\ \textcolor{stringliteral}{"{}Erro\ deveria\ permitir\ agendamento\ no\ limite\ de\ 60\ dias"{}});}
+\DoxyCodeLine{00112\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_a3ee8ca88565aa79c733d132fd43b6c8e}{validar\_limite\_agendamento}}(61)\ ==\ -\/1,\ \textcolor{stringliteral}{"{}Erro\ deveria\ bloquear\ agendamento\ acima\ de\ 60\ dias"{}});}
+\DoxyCodeLine{00113\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_a3ee8ca88565aa79c733d132fd43b6c8e}{validar\_limite\_agendamento}}(-\/1)\ ==\ -\/1,\ \textcolor{stringliteral}{"{}Erro\ deveria\ bloquear\ agendamento\ em\ data\ passada"{}});}
+\DoxyCodeLine{00114\ \}}
+
+\end{DoxyCode}
+\Hypertarget{_teste_projeto_barbearia_8c_a434038a4e459f15967c76091c320145f}\index{TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}!MU\_TEST@{MU\_TEST}}
+\index{MU\_TEST@{MU\_TEST}!TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}}
+\doxysubsubsection{\texorpdfstring{MU\_TEST()}{MU\_TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [13/15]}}
+{\footnotesize\ttfamily \label{_teste_projeto_barbearia_8c_a434038a4e459f15967c76091c320145f} 
+MU\+\_\+\+TEST (\begin{DoxyParamCaption}\item[{teste\+\_\+validar\+\_\+servico\+\_\+cadastro}]{}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source_l00116}{116}} do ficheiro \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source}{Teste\+Projeto\+Barbearia.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00116\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00117\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_af3d6041b56dffd1b9b3f296d9e5192eb}{validar\_servico\_cadastro}}(30,\ 25.0,\ 1)\ ==\ 1,\ \textcolor{stringliteral}{"{}Erro\ deveria\ aceitar\ servico\ ativo\ com\ duracao\ e\ preco\ validos"{}});}
+\DoxyCodeLine{00118\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_af3d6041b56dffd1b9b3f296d9e5192eb}{validar\_servico\_cadastro}}(0,\ 25.0,\ 1)\ ==\ -\/1,\ \textcolor{stringliteral}{"{}Erro\ deveria\ recusar\ servico\ com\ duracao\ zero"{}});}
+\DoxyCodeLine{00119\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_af3d6041b56dffd1b9b3f296d9e5192eb}{validar\_servico\_cadastro}}(30,\ 0.0,\ 1)\ ==\ -\/1,\ \textcolor{stringliteral}{"{}Erro\ deveria\ recusar\ servico\ com\ preco\ zero"{}});}
+\DoxyCodeLine{00120\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_af3d6041b56dffd1b9b3f296d9e5192eb}{validar\_servico\_cadastro}}(30,\ 25.0,\ 0)\ ==\ -\/1,\ \textcolor{stringliteral}{"{}Erro\ deveria\ bloquear\ servico\ inativo"{}});}
+\DoxyCodeLine{00121\ \}}
+
+\end{DoxyCode}
+\Hypertarget{_teste_projeto_barbearia_8c_a3325c8257e9f1e917f7cf5a7321cb447}\index{TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}!MU\_TEST@{MU\_TEST}}
+\index{MU\_TEST@{MU\_TEST}!TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}}
+\doxysubsubsection{\texorpdfstring{MU\_TEST()}{MU\_TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [14/15]}}
+{\footnotesize\ttfamily \label{_teste_projeto_barbearia_8c_a3325c8257e9f1e917f7cf5a7321cb447} 
+MU\+\_\+\+TEST (\begin{DoxyParamCaption}\item[{teste\+\_\+validar\+\_\+usuario}]{}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source_l00093}{93}} do ficheiro \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source}{Teste\+Projeto\+Barbearia.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00093\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00094\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_a04df3f6e5ef4b6704337599147c01362}{validar\_usuario}}(\textcolor{stringliteral}{"{}12345678901"{}},\ \textcolor{stringliteral}{"{}senha123"{}})\ ==\ 1,\ \textcolor{stringliteral}{"{}Erro\ deveria\ aceitar\ CPF\ com\ 11\ digitos\ e\ senha\ com\ 8\ caracteres"{}});}
+\DoxyCodeLine{00095\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_a04df3f6e5ef4b6704337599147c01362}{validar\_usuario}}(\textcolor{stringliteral}{"{}123"{}},\ \textcolor{stringliteral}{"{}senha123"{}})\ ==\ -\/1,\ \textcolor{stringliteral}{"{}Erro\ deveria\ bloquear\ CPF\ com\ menos\ de\ 11\ digitos"{}});}
+\DoxyCodeLine{00096\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_a04df3f6e5ef4b6704337599147c01362}{validar\_usuario}}(\textcolor{stringliteral}{"{}123456789012"{}},\ \textcolor{stringliteral}{"{}senha123"{}})\ ==\ -\/1,\ \textcolor{stringliteral}{"{}Erro\ deveria\ bloquear\ CPF\ com\ mais\ de\ 11\ digitos"{}});}
+\DoxyCodeLine{00097\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_a04df3f6e5ef4b6704337599147c01362}{validar\_usuario}}(\textcolor{stringliteral}{"{}12345678901"{}},\ \textcolor{stringliteral}{"{}1234"{}})\ ==\ -\/1,\ \textcolor{stringliteral}{"{}Erro\ deveria\ bloquear\ senha\ com\ menos\ de\ 8\ caracteres"{}});\ \ \ \ \ \ \ }
+\DoxyCodeLine{00098\ \}}
+
+\end{DoxyCode}
+\Hypertarget{_teste_projeto_barbearia_8c_a9e9a8e7c245efb6b13864fcadd09fc41}\index{TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}!MU\_TEST@{MU\_TEST}}
+\index{MU\_TEST@{MU\_TEST}!TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}}
+\doxysubsubsection{\texorpdfstring{MU\_TEST()}{MU\_TEST()}\hspace{0.1cm}{\footnotesize\ttfamily [15/15]}}
+{\footnotesize\ttfamily \label{_teste_projeto_barbearia_8c_a9e9a8e7c245efb6b13864fcadd09fc41} 
+MU\+\_\+\+TEST (\begin{DoxyParamCaption}\item[{teste\+\_\+verificar\+\_\+conflito\+\_\+agenda}]{}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source_l00102}{102}} do ficheiro \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source}{Teste\+Projeto\+Barbearia.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00102\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00103\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_adf72ff77a13d3433616f2072d0f0eda2}{verificar\_conflito\_agenda}}(1,\ 15,\ 14,\ 1,\ 15,\ 14)\ ==\ -\/1,\ \textcolor{stringliteral}{"{}Erro\ deveria\ bloquear\ mesmo\ barbeiro,\ mesmo\ dia\ e\ mesma\ hora"{}});}
+\DoxyCodeLine{00104\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_adf72ff77a13d3433616f2072d0f0eda2}{verificar\_conflito\_agenda}}(2,\ 15,\ 14,\ 1,\ 15,\ 14)\ ==\ 1,\ \textcolor{stringliteral}{"{}Erro\ deveria\ permitir\ mesmo\ dia\ e\ hora\ se\ o\ barbeiro\ for\ diferente"{}});}
+\DoxyCodeLine{00105\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_adf72ff77a13d3433616f2072d0f0eda2}{verificar\_conflito\_agenda}}(1,\ 15,\ 15,\ 1,\ 15,\ 14)\ ==\ 1,\ \textcolor{stringliteral}{"{}Erro\ deveria\ permitir\ mesmo\ barbeiro\ e\ dia\ em\ horario\ livre\ diferente"{}});}
+\DoxyCodeLine{00106\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_a63d86a2a5916a3cdd504f2c1547e11ac}{mu\_assert}}(\doxymbox{\hyperlink{main_8c_adf72ff77a13d3433616f2072d0f0eda2}{verificar\_conflito\_agenda}}(1,\ 16,\ 14,\ 1,\ 15,\ 14)\ ==\ 1,\ \textcolor{stringliteral}{"{}Erro\ deveria\ permitir\ mesmo\ barbeiro\ e\ hora\ em\ dia\ diferente"{}});}
+\DoxyCodeLine{00107\ \}}
+
+\end{DoxyCode}
+\Hypertarget{_teste_projeto_barbearia_8c_a2f093aa9a6933b60da9651de479e2c50}\index{TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}!MU\_TEST\_SUITE@{MU\_TEST\_SUITE}}
+\index{MU\_TEST\_SUITE@{MU\_TEST\_SUITE}!TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}}
+\doxysubsubsection{\texorpdfstring{MU\_TEST\_SUITE()}{MU\_TEST\_SUITE()}}
+{\footnotesize\ttfamily \label{_teste_projeto_barbearia_8c_a2f093aa9a6933b60da9651de479e2c50} 
+MU\+\_\+\+TEST\+\_\+\+SUITE (\begin{DoxyParamCaption}\item[{teste\+\_\+suite}]{}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source_l00123}{123}} do ficheiro \doxymbox{\hyperlink{_teste_projeto_barbearia_8c_source}{Teste\+Projeto\+Barbearia.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00123\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00124\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_acef7e3a7858368882ef2b560be0d10bb}{MU\_RUN\_TEST}}(teste\_preco\_servico);\ \ \ }
+\DoxyCodeLine{00125\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_acef7e3a7858368882ef2b560be0d10bb}{MU\_RUN\_TEST}}(teste\_preco\_erro);}
+\DoxyCodeLine{00126\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_acef7e3a7858368882ef2b560be0d10bb}{MU\_RUN\_TEST}}(teste\_calcular\_servicos);}
+\DoxyCodeLine{00127\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_acef7e3a7858368882ef2b560be0d10bb}{MU\_RUN\_TEST}}(teste\_calcular\_erro);}
+\DoxyCodeLine{00128\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_acef7e3a7858368882ef2b560be0d10bb}{MU\_RUN\_TEST}}(teste\_total\_sem\_desconto);}
+\DoxyCodeLine{00129\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_acef7e3a7858368882ef2b560be0d10bb}{MU\_RUN\_TEST}}(teste\_total\_combo\_com\_desconto);}
+\DoxyCodeLine{00130\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_acef7e3a7858368882ef2b560be0d10bb}{MU\_RUN\_TEST}}(teste\_tres\_servicos\_com\_desconto);}
+\DoxyCodeLine{00131\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_acef7e3a7858368882ef2b560be0d10bb}{MU\_RUN\_TEST}}(teste\_total\_invertido);}
+\DoxyCodeLine{00132\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_acef7e3a7858368882ef2b560be0d10bb}{MU\_RUN\_TEST}}(teste\_total\_servico\_repetido);}
+\DoxyCodeLine{00133\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_acef7e3a7858368882ef2b560be0d10bb}{MU\_RUN\_TEST}}(teste\_total\_lista\_vazia);}
+\DoxyCodeLine{00134\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_acef7e3a7858368882ef2b560be0d10bb}{MU\_RUN\_TEST}}(teste\_validar\_usuario);}
+\DoxyCodeLine{00135\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_acef7e3a7858368882ef2b560be0d10bb}{MU\_RUN\_TEST}}(teste\_validar\_horario);}
+\DoxyCodeLine{00136\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_acef7e3a7858368882ef2b560be0d10bb}{MU\_RUN\_TEST}}(teste\_verificar\_conflito\_agenda);}
+\DoxyCodeLine{00137\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_acef7e3a7858368882ef2b560be0d10bb}{MU\_RUN\_TEST}}(teste\_validar\_limite\_agendamento);}
+\DoxyCodeLine{00138\ \ \ \ \ \doxymbox{\hyperlink{minunit_8h_acef7e3a7858368882ef2b560be0d10bb}{MU\_RUN\_TEST}}(teste\_validar\_servico\_cadastro);}
+\DoxyCodeLine{00139\ \}}
+
+\end{DoxyCode}
+\Hypertarget{_teste_projeto_barbearia_8c_a327bc6f667bc58d2ff58830e4f47db3d}\index{TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}!preco\_servico@{preco\_servico}}
+\index{preco\_servico@{preco\_servico}!TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}}
+\doxysubsubsection{\texorpdfstring{preco\_servico()}{preco\_servico()}}
+{\footnotesize\ttfamily \label{_teste_projeto_barbearia_8c_a327bc6f667bc58d2ff58830e4f47db3d} 
+double preco\+\_\+servico (\begin{DoxyParamCaption}\item[{int}]{codigo}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{main_8c_source_l00031}{31}} do ficheiro \doxymbox{\hyperlink{main_8c_source}{main.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00031\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keywordflow}{switch}\ (codigo)\ \{}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 1:\ \textcolor{keywordflow}{return}\ 25.0;\ \ \textcolor{comment}{/*\ Sobrancelha\ */}}
+\DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 2:\ \textcolor{keywordflow}{return}\ 35.0;\ \ \textcolor{comment}{/*\ Corte\ */}}
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 3:\ \textcolor{keywordflow}{return}\ 25.0;\ \ \textcolor{comment}{/*\ Barba\ */}}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 4:\ \textcolor{keywordflow}{return}\ 50.0;\ \ \textcolor{comment}{/*\ Combo\ */}}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 5:\ \textcolor{keywordflow}{return}\ 120.0;\ \textcolor{comment}{/*\ Plano\ Mensal\ */}}
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \textcolor{keywordflow}{return}\ -\/1.0;}
+\DoxyCodeLine{00039\ \ \ \ \ \}}
+\DoxyCodeLine{00040\ \}}
+
+\end{DoxyCode}
+\Hypertarget{_teste_projeto_barbearia_8c_af56b7812b86f83544c4a2f826454db50}\index{TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}!validar\_horario@{validar\_horario}}
+\index{validar\_horario@{validar\_horario}!TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}}
+\doxysubsubsection{\texorpdfstring{validar\_horario()}{validar\_horario()}}
+{\footnotesize\ttfamily \label{_teste_projeto_barbearia_8c_af56b7812b86f83544c4a2f826454db50} 
+int validar\+\_\+horario (\begin{DoxyParamCaption}\item[{int}]{hora}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{main_8c_source_l00011}{11}} do ficheiro \doxymbox{\hyperlink{main_8c_source}{main.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00011\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00012\ \ \ \ \ \textcolor{keywordflow}{if}\ (hora\ <\ 9\ ||\ hora\ >\ 19\ ||\ hora\ ==\ 12)\ \{}
+\DoxyCodeLine{00013\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{00014\ \ \ \ \ \}}
+\DoxyCodeLine{00015\ \ \ \ \ \textcolor{keywordflow}{return}\ 1;}
+\DoxyCodeLine{00016\ \}}
+
+\end{DoxyCode}
+\Hypertarget{_teste_projeto_barbearia_8c_a3ee8ca88565aa79c733d132fd43b6c8e}\index{TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}!validar\_limite\_agendamento@{validar\_limite\_agendamento}}
+\index{validar\_limite\_agendamento@{validar\_limite\_agendamento}!TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}}
+\doxysubsubsection{\texorpdfstring{validar\_limite\_agendamento()}{validar\_limite\_agendamento()}}
+{\footnotesize\ttfamily \label{_teste_projeto_barbearia_8c_a3ee8ca88565aa79c733d132fd43b6c8e} 
+int validar\+\_\+limite\+\_\+agendamento (\begin{DoxyParamCaption}\item[{int}]{dias\+\_\+antecedencia}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{main_8c_source_l00079}{79}} do ficheiro \doxymbox{\hyperlink{main_8c_source}{main.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00079\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00080\ \ \ \ \ \textcolor{keywordflow}{if}\ (dias\_antecedencia\ <\ 0\ ||\ dias\_antecedencia\ >\ 60)\ \{}
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{00082\ \ \ \ \ \}}
+\DoxyCodeLine{00083\ \ \ \ \ \textcolor{keywordflow}{return}\ 1;}
+\DoxyCodeLine{00084\ \}}
+
+\end{DoxyCode}
+\Hypertarget{_teste_projeto_barbearia_8c_af3d6041b56dffd1b9b3f296d9e5192eb}\index{TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}!validar\_servico\_cadastro@{validar\_servico\_cadastro}}
+\index{validar\_servico\_cadastro@{validar\_servico\_cadastro}!TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}}
+\doxysubsubsection{\texorpdfstring{validar\_servico\_cadastro()}{validar\_servico\_cadastro()}}
+{\footnotesize\ttfamily \label{_teste_projeto_barbearia_8c_af3d6041b56dffd1b9b3f296d9e5192eb} 
+int validar\+\_\+servico\+\_\+cadastro (\begin{DoxyParamCaption}\item[{int}]{duracao\+\_\+minutos}{, }\item[{double}]{preco}{, }\item[{int}]{ativo}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{main_8c_source_l00086}{86}} do ficheiro \doxymbox{\hyperlink{main_8c_source}{main.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00086\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00087\ \ \ \ \ \textcolor{keywordflow}{if}\ (duracao\_minutos\ <=\ 0\ ||\ preco\ <=\ 0.0\ ||\ ativo\ !=\ 1)\ \{}
+\DoxyCodeLine{00088\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{00089\ \ \ \ \ \}}
+\DoxyCodeLine{00090\ \ \ \ \ \textcolor{keywordflow}{return}\ 1;}
+\DoxyCodeLine{00091\ \}}
+
+\end{DoxyCode}
+\Hypertarget{_teste_projeto_barbearia_8c_a04df3f6e5ef4b6704337599147c01362}\index{TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}!validar\_usuario@{validar\_usuario}}
+\index{validar\_usuario@{validar\_usuario}!TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}}
+\doxysubsubsection{\texorpdfstring{validar\_usuario()}{validar\_usuario()}}
+{\footnotesize\ttfamily \label{_teste_projeto_barbearia_8c_a04df3f6e5ef4b6704337599147c01362} 
+int validar\+\_\+usuario (\begin{DoxyParamCaption}\item[{const char}]{cpf}{\+[$\,$], }\item[{const char}]{senha}{\+[$\,$]}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{main_8c_source_l00018}{18}} do ficheiro \doxymbox{\hyperlink{main_8c_source}{main.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00018\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00019\ \ \ \ \ \textcolor{keywordflow}{if}\ (cpf\ ==\ NULL\ ||\ senha\ ==\ NULL)\ \{}
+\DoxyCodeLine{00020\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{00021\ \ \ \ \ \}}
+\DoxyCodeLine{00022\ \ \ \ \ \textcolor{keywordflow}{if}\ (strlen(cpf)\ !=\ 11)\ \{}
+\DoxyCodeLine{00023\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{00024\ \ \ \ \ \}}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordflow}{if}\ (strlen(senha)\ <\ 8)\ \{}
+\DoxyCodeLine{00026\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{00027\ \ \ \ \ \}}
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keywordflow}{return}\ 1;}
+\DoxyCodeLine{00029\ \}}
+
+\end{DoxyCode}
+\Hypertarget{_teste_projeto_barbearia_8c_adf72ff77a13d3433616f2072d0f0eda2}\index{TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}!verificar\_conflito\_agenda@{verificar\_conflito\_agenda}}
+\index{verificar\_conflito\_agenda@{verificar\_conflito\_agenda}!TesteProjetoBarbearia.c@{TesteProjetoBarbearia.c}}
+\doxysubsubsection{\texorpdfstring{verificar\_conflito\_agenda()}{verificar\_conflito\_agenda()}}
+{\footnotesize\ttfamily \label{_teste_projeto_barbearia_8c_adf72ff77a13d3433616f2072d0f0eda2} 
+int verificar\+\_\+conflito\+\_\+agenda (\begin{DoxyParamCaption}\item[{int}]{barbeiro\+\_\+solicitado}{, }\item[{int}]{dia\+\_\+solicitado}{, }\item[{int}]{hora\+\_\+solicitada}{, }\item[{int}]{barbeiro\+\_\+ocupado}{, }\item[{int}]{dia\+\_\+ocupado}{, }\item[{int}]{hora\+\_\+ocupada}{}\end{DoxyParamCaption})}
+
+
+
+Definido na linha \doxymbox{\hyperlink{main_8c_source_l00069}{69}} do ficheiro \doxymbox{\hyperlink{main_8c_source}{main.\+c}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00070\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00071\ \ \ \ \ \textcolor{keywordflow}{if}\ (barbeiro\_solicitado\ ==\ barbeiro\_ocupado\ \&\&}
+\DoxyCodeLine{00072\ \ \ \ \ \ \ \ \ dia\_solicitado\ ==\ dia\_ocupado\ \&\&}
+\DoxyCodeLine{00073\ \ \ \ \ \ \ \ \ hora\_solicitada\ ==\ hora\_ocupada)\ \{}
+\DoxyCodeLine{00074\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{00075\ \ \ \ \ \}}
+\DoxyCodeLine{00076\ \ \ \ \ \textcolor{keywordflow}{return}\ 1;}
+\DoxyCodeLine{00077\ \}}
+
+\end{DoxyCode}

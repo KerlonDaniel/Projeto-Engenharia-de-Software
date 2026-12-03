@@ -1,0 +1,414 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Sistema de Agendamento de Barbearia: Referência ao ficheiro main.c</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="module">
+import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
+mermaid.initialize({ startOnLoad: true, theme: theme });
+</script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Sistema de Agendamento de Barbearia<span id="projectnumber">&#160;1.2.0</span>
+   </div>
+   <div id="projectbrief">Sistema em C para gestao de horarios, servicos e validacoes de barbearia - Dupla: Davi Paraizo e Kerlon Daniel</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Localizar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('main_8c.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrada</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referência ao ficheiro main.c</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Implementacao das regras de negocio e validacoes do Sistema de Barbearia.  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &lt;string.h&gt;</code><br />
+</div>
+<p><a href="main_8c_source.html">Ir para o código fonte deste ficheiro.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:af56b7812b86f83544c4a2f826454db50" id="r_af56b7812b86f83544c4a2f826454db50"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#af56b7812b86f83544c4a2f826454db50">validar_horario</a> (int hora)</td></tr>
+<tr class="memitem:a04df3f6e5ef4b6704337599147c01362" id="r_a04df3f6e5ef4b6704337599147c01362"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a04df3f6e5ef4b6704337599147c01362">validar_usuario</a> (const char cpf[], const char senha[])</td></tr>
+<tr class="memitem:a327bc6f667bc58d2ff58830e4f47db3d" id="r_a327bc6f667bc58d2ff58830e4f47db3d"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a327bc6f667bc58d2ff58830e4f47db3d">preco_servico</a> (int codigo)</td></tr>
+<tr class="memitem:aa85914016378b2c449845823fa7cb52d" id="r_aa85914016378b2c449845823fa7cb52d"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#aa85914016378b2c449845823fa7cb52d">calcular_total</a> (const int codigos[], int quantidade)</td></tr>
+<tr class="memitem:adf72ff77a13d3433616f2072d0f0eda2" id="r_adf72ff77a13d3433616f2072d0f0eda2"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#adf72ff77a13d3433616f2072d0f0eda2">verificar_conflito_agenda</a> (int barbeiro_solicitado, int dia_solicitado, int hora_solicitada, int barbeiro_ocupado, int dia_ocupado, int hora_ocupada)</td></tr>
+<tr class="memitem:a3ee8ca88565aa79c733d132fd43b6c8e" id="r_a3ee8ca88565aa79c733d132fd43b6c8e"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a3ee8ca88565aa79c733d132fd43b6c8e">validar_limite_agendamento</a> (int dias_antecedencia)</td></tr>
+<tr class="memitem:af3d6041b56dffd1b9b3f296d9e5192eb" id="r_af3d6041b56dffd1b9b3f296d9e5192eb"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#af3d6041b56dffd1b9b3f296d9e5192eb">validar_servico_cadastro</a> (int duracao_minutos, double preco, int ativo)</td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Implementacao das regras de negocio e validacoes do Sistema de Barbearia. </p>
+<dl class="section author"><dt>Autor</dt><dd>Davi Paraizo </dd>
+<dd>
+Kerlon </dd></dl>
+<dl class="section date"><dt>Data</dt><dd>2026 </dd></dl>
+
+<p class="definition">Definido no ficheiro <a class="el" href="main_8c_source.html">main.c</a>.</p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentação das funções</h2>
+<a id="aa85914016378b2c449845823fa7cb52d" name="aa85914016378b2c449845823fa7cb52d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa85914016378b2c449845823fa7cb52d">&#9670;&#160;</a></span>calcular_total()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double calcular_total </td>
+          <td>(</td>
+          <td class="paramtype">const int</td>          <td class="paramname"><span class="paramname"><em>codigos</em></span>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>quantidade</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="main_8c_source.html#l00042">42</a> do ficheiro <a class="el" href="main_8c_source.html">main.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   42</span>                                                           {</div>
+<div class="line"><span class="lineno">   43</span>    <span class="keywordflow">if</span> (quantidade &lt;= 0 || codigos == NULL) {</div>
+<div class="line"><span class="lineno">   44</span>        <span class="keywordflow">return</span> 0.0;</div>
+<div class="line"><span class="lineno">   45</span>    }</div>
+<div class="line"><span class="lineno">   46</span> </div>
+<div class="line"><span class="lineno">   47</span>    <span class="keywordtype">double</span> total = 0.0;</div>
+<div class="line"><span class="lineno">   48</span>    <span class="keywordtype">int</span> tem_sobrancelha = 0;</div>
+<div class="line"><span class="lineno">   49</span>    <span class="keywordtype">int</span> tem_corte = 0;</div>
+<div class="line"><span class="lineno">   50</span> </div>
+<div class="line"><span class="lineno">   51</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; quantidade; i++) {</div>
+<div class="line"><span class="lineno">   52</span>        <span class="keywordtype">double</span> p = <a class="code hl_function" href="#a327bc6f667bc58d2ff58830e4f47db3d">preco_servico</a>(codigos[i]);</div>
+<div class="line"><span class="lineno">   53</span>        <span class="keywordflow">if</span> (p &lt; 0) {</div>
+<div class="line"><span class="lineno">   54</span>            <span class="keywordflow">return</span> -1.0;</div>
+<div class="line"><span class="lineno">   55</span>        }</div>
+<div class="line"><span class="lineno">   56</span>        total += p;</div>
+<div class="line"><span class="lineno">   57</span>        <span class="keywordflow">if</span> (codigos[i] == 1) tem_sobrancelha++;</div>
+<div class="line"><span class="lineno">   58</span>        <span class="keywordflow">if</span> (codigos[i] == 2) tem_corte++;</div>
+<div class="line"><span class="lineno">   59</span>    }</div>
+<div class="line"><span class="lineno">   60</span> </div>
+<div class="line"><span class="lineno">   61</span>    <span class="comment">/* Desconto de combo: Sobrancelha (25) + Corte (35) = 60 -&gt; 50 */</span></div>
+<div class="line"><span class="lineno">   62</span>    <span class="keywordflow">if</span> (quantidade == 2 &amp;&amp; tem_sobrancelha == 1 &amp;&amp; tem_corte == 1) {</div>
+<div class="line"><span class="lineno">   63</span>        total -= 10.0;</div>
+<div class="line"><span class="lineno">   64</span>    }</div>
+<div class="line"><span class="lineno">   65</span> </div>
+<div class="line"><span class="lineno">   66</span>    <span class="keywordflow">return</span> total;</div>
+<div class="line"><span class="lineno">   67</span>}</div>
+<div class="ttc" id="amain_8c_html_a327bc6f667bc58d2ff58830e4f47db3d"><div class="ttname"><a href="#a327bc6f667bc58d2ff58830e4f47db3d">preco_servico</a></div><div class="ttdeci">double preco_servico(int codigo)</div><div class="ttdef"><b>Definição</b> <a href="main_8c_source.html#l00031">main.c:31</a></div></div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a327bc6f667bc58d2ff58830e4f47db3d" name="a327bc6f667bc58d2ff58830e4f47db3d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a327bc6f667bc58d2ff58830e4f47db3d">&#9670;&#160;</a></span>preco_servico()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double preco_servico </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>codigo</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="main_8c_source.html#l00031">31</a> do ficheiro <a class="el" href="main_8c_source.html">main.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   31</span>                                 {</div>
+<div class="line"><span class="lineno">   32</span>    <span class="keywordflow">switch</span> (codigo) {</div>
+<div class="line"><span class="lineno">   33</span>        <span class="keywordflow">case</span> 1: <span class="keywordflow">return</span> 25.0;  <span class="comment">/* Sobrancelha */</span></div>
+<div class="line"><span class="lineno">   34</span>        <span class="keywordflow">case</span> 2: <span class="keywordflow">return</span> 35.0;  <span class="comment">/* Corte */</span></div>
+<div class="line"><span class="lineno">   35</span>        <span class="keywordflow">case</span> 3: <span class="keywordflow">return</span> 25.0;  <span class="comment">/* Barba */</span></div>
+<div class="line"><span class="lineno">   36</span>        <span class="keywordflow">case</span> 4: <span class="keywordflow">return</span> 50.0;  <span class="comment">/* Combo */</span></div>
+<div class="line"><span class="lineno">   37</span>        <span class="keywordflow">case</span> 5: <span class="keywordflow">return</span> 120.0; <span class="comment">/* Plano Mensal */</span></div>
+<div class="line"><span class="lineno">   38</span>        <span class="keywordflow">default</span>: <span class="keywordflow">return</span> -1.0;</div>
+<div class="line"><span class="lineno">   39</span>    }</div>
+<div class="line"><span class="lineno">   40</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="af56b7812b86f83544c4a2f826454db50" name="af56b7812b86f83544c4a2f826454db50"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af56b7812b86f83544c4a2f826454db50">&#9670;&#160;</a></span>validar_horario()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int validar_horario </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>hora</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="main_8c_source.html#l00011">11</a> do ficheiro <a class="el" href="main_8c_source.html">main.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   11</span>                              {</div>
+<div class="line"><span class="lineno">   12</span>    <span class="keywordflow">if</span> (hora &lt; 9 || hora &gt; 19 || hora == 12) {</div>
+<div class="line"><span class="lineno">   13</span>        <span class="keywordflow">return</span> -1;</div>
+<div class="line"><span class="lineno">   14</span>    }</div>
+<div class="line"><span class="lineno">   15</span>    <span class="keywordflow">return</span> 1;</div>
+<div class="line"><span class="lineno">   16</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a3ee8ca88565aa79c733d132fd43b6c8e" name="a3ee8ca88565aa79c733d132fd43b6c8e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3ee8ca88565aa79c733d132fd43b6c8e">&#9670;&#160;</a></span>validar_limite_agendamento()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int validar_limite_agendamento </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>dias_antecedencia</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="main_8c_source.html#l00079">79</a> do ficheiro <a class="el" href="main_8c_source.html">main.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   79</span>                                                      {</div>
+<div class="line"><span class="lineno">   80</span>    <span class="keywordflow">if</span> (dias_antecedencia &lt; 0 || dias_antecedencia &gt; 60) {</div>
+<div class="line"><span class="lineno">   81</span>        <span class="keywordflow">return</span> -1;</div>
+<div class="line"><span class="lineno">   82</span>    }</div>
+<div class="line"><span class="lineno">   83</span>    <span class="keywordflow">return</span> 1;</div>
+<div class="line"><span class="lineno">   84</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="af3d6041b56dffd1b9b3f296d9e5192eb" name="af3d6041b56dffd1b9b3f296d9e5192eb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af3d6041b56dffd1b9b3f296d9e5192eb">&#9670;&#160;</a></span>validar_servico_cadastro()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int validar_servico_cadastro </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>duracao_minutos</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>preco</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>ativo</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="main_8c_source.html#l00086">86</a> do ficheiro <a class="el" href="main_8c_source.html">main.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   86</span>                                                                           {</div>
+<div class="line"><span class="lineno">   87</span>    <span class="keywordflow">if</span> (duracao_minutos &lt;= 0 || preco &lt;= 0.0 || ativo != 1) {</div>
+<div class="line"><span class="lineno">   88</span>        <span class="keywordflow">return</span> -1;</div>
+<div class="line"><span class="lineno">   89</span>    }</div>
+<div class="line"><span class="lineno">   90</span>    <span class="keywordflow">return</span> 1;</div>
+<div class="line"><span class="lineno">   91</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="a04df3f6e5ef4b6704337599147c01362" name="a04df3f6e5ef4b6704337599147c01362"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a04df3f6e5ef4b6704337599147c01362">&#9670;&#160;</a></span>validar_usuario()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int validar_usuario </td>
+          <td>(</td>
+          <td class="paramtype">const char</td>          <td class="paramname"><span class="paramname"><em>cpf</em></span>[], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char</td>          <td class="paramname"><span class="paramname"><em>senha</em></span>[]&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="main_8c_source.html#l00018">18</a> do ficheiro <a class="el" href="main_8c_source.html">main.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   18</span>                                                          {</div>
+<div class="line"><span class="lineno">   19</span>    <span class="keywordflow">if</span> (cpf == NULL || senha == NULL) {</div>
+<div class="line"><span class="lineno">   20</span>        <span class="keywordflow">return</span> -1;</div>
+<div class="line"><span class="lineno">   21</span>    }</div>
+<div class="line"><span class="lineno">   22</span>    <span class="keywordflow">if</span> (strlen(cpf) != 11) {</div>
+<div class="line"><span class="lineno">   23</span>        <span class="keywordflow">return</span> -1;</div>
+<div class="line"><span class="lineno">   24</span>    }</div>
+<div class="line"><span class="lineno">   25</span>    <span class="keywordflow">if</span> (strlen(senha) &lt; 8) {</div>
+<div class="line"><span class="lineno">   26</span>        <span class="keywordflow">return</span> -1;</div>
+<div class="line"><span class="lineno">   27</span>    }</div>
+<div class="line"><span class="lineno">   28</span>    <span class="keywordflow">return</span> 1;</div>
+<div class="line"><span class="lineno">   29</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
+<a id="adf72ff77a13d3433616f2072d0f0eda2" name="adf72ff77a13d3433616f2072d0f0eda2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adf72ff77a13d3433616f2072d0f0eda2">&#9670;&#160;</a></span>verificar_conflito_agenda()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int verificar_conflito_agenda </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>barbeiro_solicitado</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>dia_solicitado</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>hora_solicitada</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>barbeiro_ocupado</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>dia_ocupado</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>hora_ocupada</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definido na linha <a class="el" href="main_8c_source.html#l00069">69</a> do ficheiro <a class="el" href="main_8c_source.html">main.c</a>.</p>
+<div class="fragment"><div class="line"><span class="lineno">   70</span>                                                                                       {</div>
+<div class="line"><span class="lineno">   71</span>    <span class="keywordflow">if</span> (barbeiro_solicitado == barbeiro_ocupado &amp;&amp;</div>
+<div class="line"><span class="lineno">   72</span>        dia_solicitado == dia_ocupado &amp;&amp;</div>
+<div class="line"><span class="lineno">   73</span>        hora_solicitada == hora_ocupada) {</div>
+<div class="line"><span class="lineno">   74</span>        <span class="keywordflow">return</span> -1;</div>
+<div class="line"><span class="lineno">   75</span>    }</div>
+<div class="line"><span class="lineno">   76</span>    <span class="keywordflow">return</span> 1;</div>
+<div class="line"><span class="lineno">   77</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="main_8c.html">main.c</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

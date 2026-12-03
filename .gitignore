@@ -1,0 +1,6 @@
+# Ignorar arquivos compilados e temporários do C / Dev-C++
+*.o
+*.exe
+*.out
+*.layout
+*.depend

@@ -1,0 +1,22 @@
+\chapter{Documentação de Especificação -\/ Sistema de Agendamento de Barbearia }
+\hypertarget{md_03___documentacao}{}\label{md_03___documentacao}\index{Documentação de Especificação -\/ Sistema de Agendamento de Barbearia@{Documentação de Especificação -\/ Sistema de Agendamento de Barbearia}}
+\label{md_03___documentacao_autotoc_md0}%
+\Hypertarget{md_03___documentacao_autotoc_md0}%
+\hypertarget{md_03___documentacao_autotoc_md1}{}\doxysection{\texorpdfstring{1. Descrição do Projeto}{1. Descrição do Projeto}}\label{md_03___documentacao_autotoc_md1}
+O sistema organiza os agendamentos de uma barbearia, permitindo que clientes ou recepcionistas solicitem horários escolhendo o serviço e o barbeiro desejado, enquanto o motor de regras valida disponibilidade, expediente e integridade dos cadastros.\hypertarget{md_03___documentacao_autotoc_md2}{}\doxysection{\texorpdfstring{2. Requisitos Funcionais (RF)}{2. Requisitos Funcionais (RF)}}\label{md_03___documentacao_autotoc_md2}
+
+\begin{DoxyTable}{3}{}{}{1}
+\SetCell{bg=\tableheadbgcolor,font=\bfseries}Código  &\SetCell{bg=\tableheadbgcolor,font=\bfseries}Nome  &\SetCell{bg=\tableheadbgcolor,font=\bfseries}Descrição  \\
+{\bfseries{RF01}}  &Cadastro de Usuários  &Permitir o registro de clientes e barbeiros com validação de CPF (11 dígitos), telefone e senha (mínimo 8 caracteres).  \\
+{\bfseries{RF02}}  &Agendar Serviços  &Permitir agendar serviços vinculando cliente, barbeiro, serviço, data (até 60 dias de antecedência) e horário.  \\
+{\bfseries{RF03}}  &Cadastrar Serviços  &Permitir o cadastro de serviços com nome, descrição, preço positivo, duração em minutos e status ativo/\+inativo.  \\
+{\bfseries{RF04}}  &Cálculo de Serviços e Combos  &Calcular o valor total de um ou mais serviços, aplicando desconto automático de combo (ex: Corte + Sobrancelha = R\$ 50,00).  \\
+\end{DoxyTable}
+\hypertarget{md_03___documentacao_autotoc_md3}{}\doxysection{\texorpdfstring{3. Regras de Negócio (RDD)}{3. Regras de Negócio (RDD)}}\label{md_03___documentacao_autotoc_md3}
+
+\begin{DoxyTable}{3}{}{}{1}
+\SetCell{bg=\tableheadbgcolor,font=\bfseries}Código  &\SetCell{bg=\tableheadbgcolor,font=\bfseries}Regra  &\SetCell{bg=\tableheadbgcolor,font=\bfseries}Critério de Validação  \\
+{\bfseries{RDD01}}  &Bloqueio de Conflito  &Não permitir horários sobrepostos para o mesmo barbeiro na mesma data.  \\
+{\bfseries{RDD02}}  &Horário de Expediente  &Aceitar agendamentos apenas entre 09h e 19h, bloqueando o horário de almoço (12h).  \\
+{\bfseries{RDD03}}  &Janela de Antecedência  &Permitir agendamentos para o mesmo dia (0 dias) até o limite máximo de 60 dias futuros.  \\
+\end{DoxyTable}

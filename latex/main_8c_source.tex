@@ -1,0 +1,90 @@
+\doxysection{main.\+c}
+\hypertarget{main_8c_source}{}\label{main_8c_source}\doxymbox{\hyperlink{main_8c}{Ir para a documentação deste ficheiro.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00008}00008\ }
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00009}00009\ \textcolor{preprocessor}{\#include\ <string.h>}}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00010}00010\ }
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00011}\doxymbox{\hyperlink{main_8c_af56b7812b86f83544c4a2f826454db50}{00011}}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{main_8c_af56b7812b86f83544c4a2f826454db50}{validar\_horario}}(\textcolor{keywordtype}{int}\ hora)\ \{}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00012}00012\ \ \ \ \ \textcolor{keywordflow}{if}\ (hora\ <\ 9\ ||\ hora\ >\ 19\ ||\ hora\ ==\ 12)\ \{}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00013}00013\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00014}00014\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00015}00015\ \ \ \ \ \textcolor{keywordflow}{return}\ 1;}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00016}00016\ \}}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00017}00017\ }
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00018}\doxymbox{\hyperlink{main_8c_a04df3f6e5ef4b6704337599147c01362}{00018}}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{main_8c_a04df3f6e5ef4b6704337599147c01362}{validar\_usuario}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}\ cpf[],\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}\ senha[])\ \{}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00019}00019\ \ \ \ \ \textcolor{keywordflow}{if}\ (cpf\ ==\ NULL\ ||\ senha\ ==\ NULL)\ \{}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00020}00020\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00021}00021\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00022}00022\ \ \ \ \ \textcolor{keywordflow}{if}\ (strlen(cpf)\ !=\ 11)\ \{}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00023}00023\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00024}00024\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00025}00025\ \ \ \ \ \textcolor{keywordflow}{if}\ (strlen(senha)\ <\ 8)\ \{}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00026}00026\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00027}00027\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00028}00028\ \ \ \ \ \textcolor{keywordflow}{return}\ 1;}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00029}00029\ \}}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00030}00030\ }
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00031}\doxymbox{\hyperlink{main_8c_a327bc6f667bc58d2ff58830e4f47db3d}{00031}}\ \textcolor{keywordtype}{double}\ \doxymbox{\hyperlink{main_8c_a327bc6f667bc58d2ff58830e4f47db3d}{preco\_servico}}(\textcolor{keywordtype}{int}\ codigo)\ \{}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00032}00032\ \ \ \ \ \textcolor{keywordflow}{switch}\ (codigo)\ \{}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00033}00033\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 1:\ \textcolor{keywordflow}{return}\ 25.0;\ \ \textcolor{comment}{/*\ Sobrancelha\ */}}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00034}00034\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 2:\ \textcolor{keywordflow}{return}\ 35.0;\ \ \textcolor{comment}{/*\ Corte\ */}}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00035}00035\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 3:\ \textcolor{keywordflow}{return}\ 25.0;\ \ \textcolor{comment}{/*\ Barba\ */}}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00036}00036\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 4:\ \textcolor{keywordflow}{return}\ 50.0;\ \ \textcolor{comment}{/*\ Combo\ */}}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00037}00037\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 5:\ \textcolor{keywordflow}{return}\ 120.0;\ \textcolor{comment}{/*\ Plano\ Mensal\ */}}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00038}00038\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:\ \textcolor{keywordflow}{return}\ -\/1.0;}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00039}00039\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00040}00040\ \}}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00041}00041\ }
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00042}\doxymbox{\hyperlink{main_8c_aa85914016378b2c449845823fa7cb52d}{00042}}\ \textcolor{keywordtype}{double}\ \doxymbox{\hyperlink{main_8c_aa85914016378b2c449845823fa7cb52d}{calcular\_total}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ codigos[],\ \textcolor{keywordtype}{int}\ quantidade)\ \{}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00043}00043\ \ \ \ \ \textcolor{keywordflow}{if}\ (quantidade\ <=\ 0\ ||\ codigos\ ==\ NULL)\ \{}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00044}00044\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ 0.0;}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00045}00045\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00046}00046\ }
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00047}00047\ \ \ \ \ \textcolor{keywordtype}{double}\ total\ =\ 0.0;}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00048}00048\ \ \ \ \ \textcolor{keywordtype}{int}\ tem\_sobrancelha\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00049}00049\ \ \ \ \ \textcolor{keywordtype}{int}\ tem\_corte\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00050}00050\ }
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00051}00051\ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ quantidade;\ i++)\ \{}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00052}00052\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ p\ =\ \doxymbox{\hyperlink{main_8c_a327bc6f667bc58d2ff58830e4f47db3d}{preco\_servico}}(codigos[i]);}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00053}00053\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (p\ <\ 0)\ \{}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00054}00054\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1.0;}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00055}00055\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00056}00056\ \ \ \ \ \ \ \ \ total\ +=\ p;}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00057}00057\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (codigos[i]\ ==\ 1)\ tem\_sobrancelha++;}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00058}00058\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (codigos[i]\ ==\ 2)\ tem\_corte++;}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00059}00059\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00060}00060\ }
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00061}00061\ \ \ \ \ \textcolor{comment}{/*\ Desconto\ de\ combo:\ Sobrancelha\ (25)\ +\ Corte\ (35)\ =\ 60\ -\/>\ 50\ */}}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00062}00062\ \ \ \ \ \textcolor{keywordflow}{if}\ (quantidade\ ==\ 2\ \&\&\ tem\_sobrancelha\ ==\ 1\ \&\&\ tem\_corte\ ==\ 1)\ \{}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00063}00063\ \ \ \ \ \ \ \ \ total\ -\/=\ 10.0;}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00064}00064\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00065}00065\ }
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00066}00066\ \ \ \ \ \textcolor{keywordflow}{return}\ total;}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00067}00067\ \}}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00068}00068\ }
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00069}\doxymbox{\hyperlink{main_8c_adf72ff77a13d3433616f2072d0f0eda2}{00069}}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{main_8c_adf72ff77a13d3433616f2072d0f0eda2}{verificar\_conflito\_agenda}}(\textcolor{keywordtype}{int}\ barbeiro\_solicitado,\ \textcolor{keywordtype}{int}\ dia\_solicitado,\ \textcolor{keywordtype}{int}\ hora\_solicitada,}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00070}00070\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ barbeiro\_ocupado,\ \textcolor{keywordtype}{int}\ dia\_ocupado,\ \textcolor{keywordtype}{int}\ hora\_ocupada)\ \{}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00071}00071\ \ \ \ \ \textcolor{keywordflow}{if}\ (barbeiro\_solicitado\ ==\ barbeiro\_ocupado\ \&\&}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00072}00072\ \ \ \ \ \ \ \ \ dia\_solicitado\ ==\ dia\_ocupado\ \&\&}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00073}00073\ \ \ \ \ \ \ \ \ hora\_solicitada\ ==\ hora\_ocupada)\ \{}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00074}00074\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00075}00075\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00076}00076\ \ \ \ \ \textcolor{keywordflow}{return}\ 1;}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00077}00077\ \}}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00078}00078\ }
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00079}\doxymbox{\hyperlink{main_8c_a3ee8ca88565aa79c733d132fd43b6c8e}{00079}}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{main_8c_a3ee8ca88565aa79c733d132fd43b6c8e}{validar\_limite\_agendamento}}(\textcolor{keywordtype}{int}\ dias\_antecedencia)\ \{}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00080}00080\ \ \ \ \ \textcolor{keywordflow}{if}\ (dias\_antecedencia\ <\ 0\ ||\ dias\_antecedencia\ >\ 60)\ \{}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00081}00081\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00082}00082\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00083}00083\ \ \ \ \ \textcolor{keywordflow}{return}\ 1;}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00084}00084\ \}}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00085}00085\ }
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00086}\doxymbox{\hyperlink{main_8c_af3d6041b56dffd1b9b3f296d9e5192eb}{00086}}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{main_8c_af3d6041b56dffd1b9b3f296d9e5192eb}{validar\_servico\_cadastro}}(\textcolor{keywordtype}{int}\ duracao\_minutos,\ \textcolor{keywordtype}{double}\ preco,\ \textcolor{keywordtype}{int}\ ativo)\ \{}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00087}00087\ \ \ \ \ \textcolor{keywordflow}{if}\ (duracao\_minutos\ <=\ 0\ ||\ preco\ <=\ 0.0\ ||\ ativo\ !=\ 1)\ \{}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00088}00088\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00089}00089\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00090}00090\ \ \ \ \ \textcolor{keywordflow}{return}\ 1;}
+\DoxyCodeLine{\Hypertarget{main_8c_source_l00091}00091\ \}}
+
+\end{DoxyCode}

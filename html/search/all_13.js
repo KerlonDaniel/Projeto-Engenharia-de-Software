@@ -1,0 +1,10 @@
+var searchData=
+[
+  ['validação_20e_20rastreabilidade_20sistema_20de_20agendamento_20de_20barbearia_0',['Matriz de Validação e Rastreabilidade - Sistema de Agendamento de Barbearia',['../md__v_a_l_i_d_a_c_a_o.html',1,'']]],
+  ['validacao_2emd_1',['VALIDACAO.md',['../_v_a_l_i_d_a_c_a_o_8md.html',1,'']]],
+  ['validar_5fhorario_2',['validar_horario',['../main_8c.html#af56b7812b86f83544c4a2f826454db50',1,'validar_horario(int hora):&#160;main.c'],['../_teste_projeto_barbearia_8c.html#af56b7812b86f83544c4a2f826454db50',1,'validar_horario(int hora):&#160;main.c']]],
+  ['validar_5flimite_5fagendamento_3',['validar_limite_agendamento',['../main_8c.html#a3ee8ca88565aa79c733d132fd43b6c8e',1,'validar_limite_agendamento(int dias_antecedencia):&#160;main.c'],['../_teste_projeto_barbearia_8c.html#a3ee8ca88565aa79c733d132fd43b6c8e',1,'validar_limite_agendamento(int dias_antecedencia):&#160;main.c']]],
+  ['validar_5fservico_5fcadastro_4',['validar_servico_cadastro',['../main_8c.html#af3d6041b56dffd1b9b3f296d9e5192eb',1,'validar_servico_cadastro(int duracao_minutos, double preco, int ativo):&#160;main.c'],['../_teste_projeto_barbearia_8c.html#af3d6041b56dffd1b9b3f296d9e5192eb',1,'validar_servico_cadastro(int duracao_minutos, double preco, int ativo):&#160;main.c']]],
+  ['validar_5fusuario_5',['validar_usuario',['../main_8c.html#a04df3f6e5ef4b6704337599147c01362',1,'validar_usuario(const char cpf[], const char senha[]):&#160;main.c'],['../_teste_projeto_barbearia_8c.html#a04df3f6e5ef4b6704337599147c01362',1,'validar_usuario(const char cpf[], const char senha[]):&#160;main.c']]],
+  ['verificar_5fconflito_5fagenda_6',['verificar_conflito_agenda',['../main_8c.html#adf72ff77a13d3433616f2072d0f0eda2',1,'verificar_conflito_agenda(int barbeiro_solicitado, int dia_solicitado, int hora_solicitada, int barbeiro_ocupado, int dia_ocupado, int hora_ocupada):&#160;main.c'],['../_teste_projeto_barbearia_8c.html#adf72ff77a13d3433616f2072d0f0eda2',1,'verificar_conflito_agenda(int barbeiro_solicitado, int dia_solicitado, int hora_solicitada, int barbeiro_ocupado, int dia_ocupado, int hora_ocupada):&#160;main.c']]]
+];
