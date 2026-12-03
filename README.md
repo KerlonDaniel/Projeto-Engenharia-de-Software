@@ -20,10 +20,3 @@ Projeto de Engenharia de Software e Qualidade de Código desenvolvido para organ
 ├── minunit.h                   # Biblioteca leve de asserções para testes em C
 └── .gitignore                  # Filtro para ignorar binários (.o, .exe) no Git
 ```
-
-## Como Executar os Testes Unitários (C / MinUnit)
-No terminal (Git Bash ou PowerShell com GCC instalado):
-```bash
-gcc main.c TesteProjetoBarbearia.c -o TesteBarbearia
-./TesteBarbearia
-```
